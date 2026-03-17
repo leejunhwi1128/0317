@@ -1,0 +1,78 @@
+/* 기본 초기화 (메인 페이지와 동일) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; background-color: #fff; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+.container { width: 1300px; margin: 0 auto; }
+
+/* 헤더 레이아웃 (메인 페이지와 동일) */
+.top-header { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 30px 20px 15px; border-bottom: 2px solid #1a438b; background-color: #f7f8fa; border-radius: 10px 10px 0 0; }.logo { font-size: 28px; font-weight: 900; color: #141414; display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.logo span { font-size: 24px; color: #1a438b; font-weight: 800; }
+.search-area { position: absolute; left: 50%; transform: translateX(-50%); display: flex; align-items: center; width: 500px; height: 45px; border: 2px solid #1a438b; border-radius: 25px; padding: 0 20px; background-color: #fff; }
+.search-area select { border: none; outline: none; font-size: 14px; margin-right: 10px; background: transparent; cursor: pointer; }
+.search-area input { flex: 1; border: none; outline: none; font-size: 15px; }
+.search-area button { background: none; border: none; font-size: 20px; cursor: pointer; color: #1a438b; }
+.top-menus { display: flex; gap: 20px; font-size: 15px; font-weight: bold; color: #555; }
+.top-menus a:hover { color: #1a438b; }
+
+/* --- 도서 상세 상단 영역 (책 표지 + 핵심 정보) --- */
+.detail-top { display: flex; gap: 50px; margin: 50px 0; } /* 왼쪽 이미지와 오른쪽 정보를 가로로 배치하고 50px 띄움 */
+
+/* 왼쪽 책 표지 이미지 영역 */
+.detail-img { width: 350px; flex-shrink: 0; } /* 화면이 줄어들어도 이미지 너비 350px은 축소되지 않도록 고정 */
+.detail-img img { width: 100%; box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1); border-radius: 4px; border: 1px solid #eee; }
+
+/* 오른쪽 도서 핵심 정보 영역 */
+.detail-info { flex: 1; display: flex; flex-direction: column; } /* 남은 가로 공간을 모두 차지하며, 자식들을 세로로 정렬 */
+.badge { display: inline-block; padding: 5px 10px; background: #508a1f; color: white; font-size: 13px; font-weight: bold; border-radius: 4px; margin-bottom: 15px; width: max-content; }
+.title { font-size: 32px; font-weight: 800; color: #222; margin-bottom: 10px; line-height: 1.3; }
+.authors { font-size: 16px; color: #666; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #ddd; }
+
+/* 출판사, 출간일, 가격 등을 깔끔하게 정렬하기 위한 행(row) 설정 */
+.info-row { display: flex; margin-bottom: 15px; font-size: 15px; }
+.info-row .label { width: 100px; color: #888; font-weight: bold; } /* 항목 이름(출판사 등)의 너비를 고정하여 줄을 맞춤 */
+.info-row .value { color: #333; }
+.price-value { font-size: 24px; color: #1a438b; font-weight: bold; }
+
+/* 장바구니, 바로구매 버튼 그룹 */
+.btn-wrap { margin-top: auto; display: flex; gap: 15px; padding-top: 30px; } /* 정보 영역의 맨 하단으로 밀어냄 */
+.btn-wrap button { flex: 1; padding: 18px 0; font-size: 18px; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+.btn-cart { background: #fff; border: 2px solid #1a438b; color: #1a438b; }
+.btn-cart:hover { background: #f0f4ff; }
+.btn-buy { background: #1a438b; color: white; }
+.btn-buy:hover { background: #13326a; }
+
+
+/* --- 도서 상세 하단 영역 (책 소개 + 리뷰) --- */
+.detail-bottom { margin-bottom: 80px; }
+.section-title { font-size: 22px; font-weight: 800; margin-bottom: 15px; color: #222; border-bottom: 2px solid #222; padding-bottom: 15px; }
+.content-box { line-height: 1.8; color: #444; font-size: 16px; background: #fdfdfd; padding: 40px; border-radius: 8px; border: 1px solid #eee; margin-bottom: 50px; }
+.empty-notice { color: #aaa; font-style: italic; text-align: center; padding: 20px 0; }
+
+/* 하드코딩된 더미 리뷰 영역 스타일 */
+.review-section { margin-top: 50px; }
+.review-list { display: flex; flex-direction: column; gap: 15px; }
+.review-item { background: #fdfdfd; padding: 25px; border-radius: 8px; border: 1px solid #eee; }
+.review-header { display: flex; justify-content: space-between; margin-bottom: 12px; align-items: center; }
+.review-author-wrap { display: flex; align-items: center; gap: 10px; }
+.review-author { font-weight: bold; color: #333; font-size: 15px; }
+.review-stars { color: #f5c518; font-size: 16px; letter-spacing: 2px; }
+.review-date { font-size: 13px; color: #888; }
+.review-text { font-size: 15px; color: #555; line-height: 1.6; }
+
+
+/* --- 연관(추천) 도서 영역 --- */
+.related-section { margin-bottom: 100px; }
+.card-area { display: flex; flex-wrap: wrap; gap: 20px; }
+
+/* 한 줄에 정확히 4개의 아이템을 배치하기 위해 calc 함수로 너비 계산 */
+.box { width: calc((100% - 60px) / 4); display: flex; flex-direction: column; text-align: center; padding: 20px; border-radius: 8px; border: 1px solid #ddd; background: #fff; }
+.box img { width: 100%; height: 220px; object-fit: contain; border-radius: 6px; margin-bottom: 15px; background-color: #f4f4f4; }
+.box h3 { font-size: 16px; margin-bottom: 5px; line-height: 1.3; }
+.box h6 { font-size: 12px; color: #888; margin-bottom: 10px; }
+.box p { font-size: 12px; color: #666; text-align: left; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 15px; }
+.box button { margin-top: auto; padding: 10px; background: #1a438b; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; transition: background 0.3s; }
+.box button:hover { background: #13326a; }
+
+/* 푸터 */
+footer { border-top: 1px solid #eee; padding: 30px 0; text-align: center; font-size: 12px; color: #888; margin-bottom: 50px; background-color: #f7f8fa; border-radius: 10px; }

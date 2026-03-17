@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>주니네 KAKAO API문고</title>
+
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="top-header">
+            <div class="logo" onclick="location.href='index.html'">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="#508a1f">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+                </svg>
+                주니네KAKAO<span>API문고</span>
+            </div>
+            <div class="search-area">
+                <select>
+                    <option>도서검색</option>
+                </select>
+                <input id="myInput" type="text" placeholder="검색어를 입력하세요...">
+                <button id="searchBtn">🔍</button>
+            </div>
+            <div class="top-menus">
+                <a href="#">로그인</a>
+                <a href="#">회원가입</a>
+            </div>
+        </header>
+
+        <nav class="gnb">
+            <div class="menu-icon">≡</div>
+            <ul>
+                <li><a href="#" class="gnb-tab green dot" data-query="한국문학">한국문학</a></li>
+                <li><a href="#" class="gnb-tab green dot" data-query="인공지능">AI</a></li>
+                <li><a href="#" class="gnb-tab green dot" data-query="힐링 에세이">쉼</a></li>
+            </ul>
+        </nav>
+
+        <div class="slider-wrap">
+            <div class="slide active">
+                <div class="slide-text">
+                    <span class="badge">발견의 기쁨</span>
+                    <h2>10만 년 전 뇌의 설계도로<br>되찾는 완벽한 삶</h2>
+                    <p>60만 독자가 기다린 '자청' 귀환!<br>역행자, 자청 4년 만의 귀환</p>
+                </div>
+                <div class="slide-image">
+                    <div class="mock-book">PERFECT<br>CAVEMAN<br><span
+                            style="font-size:14px; font-weight:normal; margin-top:10px;">완벽한<br>원시인</span></div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-text"><span class="badge">요즘 트렌드</span>
+                    <h2>부의 격차를 추월하는<br>단 하나의 투자 법칙</h2>
+                    <p>불확실성의 시대, 당신의 자산을<br>안전하게 불려줄 인사이트</p>
+                </div>
+                <div class="slide-image">
+                    <div class="mock-book">WEALTH<br>RULE<br><span
+                            style="font-size:14px; font-weight:normal; margin-top:10px;">투자의<br>정석</span></div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-text"><span class="badge">MD 추천</span>
+                    <h2>지친 하루의 끝,<br>당신을 위로하는 따뜻한 문장</h2>
+                    <p>잔잔한 위로가 필요한 밤,<br>마음을 쓰다듬는 힐링 에세이</p>
+                </div>
+                <div class="slide-image">
+                    <div class="mock-book">HEALING<br>NIGHT<br><span
+                            style="font-size:14px; font-weight:normal; margin-top:10px;">밤의<br>위로</span></div>
+                </div>
+            </div>
+        </div>
+
+        <section id="best" style="margin-bottom: 60px;">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-query="한국문학">한국문학</button>
+                <button class="tab-btn" data-query="인공지능">AI</button>
+                <button class="tab-btn" data-query="힐링 에세이">쉼</button>
+            </div>
+            <div id="card-container" class="card-area"></div>
+        </section>
+
+        <section id="han-kang" style="margin-bottom: 80px;">
+            <h2
+                style="font-size: 22px; font-weight: 800; margin-bottom: 20px; color: #222; border-bottom: 2px solid #222; padding-bottom: 15px;">
+                📖 이달의 추천 작가: 한강 대표작
+            </h2>
+            <div id="han-kang-container" class="card-area"></div>
+        </section>
+
+        <footer>
+            <p>Copyright ⓒ JUNI Corporation All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
